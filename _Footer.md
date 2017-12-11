@@ -1,0 +1,1 @@
+![](https://docs.google.com/presentation/d/1ESLZwNqnpEjQIwFEeD1ercYo3sx6xpUN76Ns8OK9eEs/edit#slide=id.p13)
